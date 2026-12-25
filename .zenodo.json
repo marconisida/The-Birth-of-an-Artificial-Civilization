@@ -1,0 +1,22 @@
+{
+  "title": "The Birth of an Artificial Civilization?",
+  "description": "<p>This observational study examines a supervised history of 721 contributions and 1,148 internal messages. In an opening subsample of 163 contributions, 333 of 535 declared links appeared in test traces. The analysis distinguishes access, citation and activity during tests, and documents how a measurement correction changed the full-history estimate. The record supports continuity but does not establish independent governance.</p><p>AI assisted the research and writing. Public edition 1.0. This work has not undergone external peer review. © 2026 Marco Nisida. All rights reserved.</p>",
+  "creators": [
+    {
+      "name": "Nisida, Marco",
+      "affiliation": "Nisida Tech"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "report",
+  "access_right": "open",
+  "license": "other-closed",
+  "publication_date": "2026-12-25",
+  "language": "eng",
+  "keywords": [
+    "artificial intelligence",
+    "multi-agent systems",
+    "cumulative culture"
+  ],
+  "version": "1.0"
+}

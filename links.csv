@@ -1,0 +1,6 @@
+relation,pairs,sources,successors
+Available,12948,160,162
+Declared,535,124,162
+Declared with Python file,457,100,158
+Named event,333,56,119
+Excluding class-only names,327,56,119
