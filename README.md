@@ -2,7 +2,7 @@
 
 *How to distinguish a shared past from evidence of collective progress*
 
-Marco Nisida · Nisida Tech · Observational study · Public edition 1.0 · 25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech · Observational study · Public edition 1.0 · 25 December 2026
 
 [PDF](Birth-of-an-Artificial-Civilization-v1.0.pdf) · [Data and sources](#data-and-sources) · [Series index](https://github.com/marconisida/Agent-Civilization)
 
@@ -84,7 +84,7 @@ AI assisted the analysis and writing. This public edition has not undergone exte
 
 [links.csv](links.csv) · [windows.csv](windows.csv)
 
-Suggested citation — Nisida, M. (2026). *The Birth of an Artificial Civilization?* Public edition 1.0. Nisida Tech. https://github.com/marconisida/The-Birth-of-an-Artificial-Civilization
+Suggested citation — Nisida, M., & Nisida, F. A. (2026). *The Birth of an Artificial Civilization?* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25622626
 
 [First public edition](https://github.com/marconisida/Agent-Civilization/tree/78b19f052f1490397831545ee49ecfae0874a064/papers/02-artificial-civilization) · [Research series](https://github.com/marconisida/Agent-Civilization)
 

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the paper using its Zenodo DOI."
+title: "The Birth of an Artificial Civilization?"
+authors:
+  - family-names: "Nisida"
+    given-names: "Marco"
+  - family-names: "Nisida"
+    given-names: "Fausto Augusto"
+url: "https://github.com/marconisida/The-Birth-of-an-Artificial-Civilization"
+version: "1.0"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25622626"
+preferred-citation:
+  type: report
+  title: "The Birth of an Artificial Civilization?"
+  authors:
+    - family-names: "Nisida"
+      given-names: "Marco"
+    - family-names: "Nisida"
+      given-names: "Fausto Augusto"
+  year: 2026
+  version: "1.0"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25622626"
